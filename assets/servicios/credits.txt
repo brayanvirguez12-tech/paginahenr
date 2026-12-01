@@ -1,0 +1,12 @@
+Service-page photos are from Pexels and are used under the Pexels License.
+Attribution is not required: https://www.pexels.com/license/
+
+medicion.jpg: https://www.pexels.com/photo/industrial-storage-tanks-against-blue-sky-31403876/
+inspeccion.jpg: https://www.pexels.com/photo/back-view-of-a-worker-wearing-a-helmet-walking-by-a-machinery-16368437/
+auditoria.jpg: https://www.pexels.com/photo/female-engineer-with-equipment-3862631/
+consultoria.jpg: https://www.pexels.com/photo/civil-engineer-planning-dam-3862365/
+asesoria.jpg: https://www.pexels.com/photo/people-with-hard-hard-standing-on-the-construction-site-8961260/
+capacitacion.jpg: https://www.pexels.com/photo/man-in-black-blazer-having-a-presentation-8761327/
+analisis.jpg: https://www.pexels.com/photo/medical-equipments-on-the-table-7298544/
+mantenimiento.jpg: https://www.pexels.com/photo/technician-inspecting-electronic-component-34054470/
+topografia.jpg: https://www.pexels.com/photo/high-precision-construction-surveying-equipment-outdoors-36930873/
